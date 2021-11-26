@@ -1,4 +1,4 @@
-# "Project TeseR"とは
+# Project TeseRとは
 
-"Project TeseR"は、同期minecraft鯖メンバーが協力して作る、本格的minecraftRPGデータパックです。
+Project TeseRは、同期minecraft鯖メンバーが協力して作る、本格的minecraftRPGデータパックです。
 
