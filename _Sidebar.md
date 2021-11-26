@@ -1,7 +1,7 @@
 # 開発者向け情報
 
 ### "Project TeseR"
-* [概要](#OVERVIEW)
+* [概要](https://github.com/Kvr0/Teser/wiki/OVERVIEW)
 
 ***
 
