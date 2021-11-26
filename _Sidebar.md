@@ -1,7 +1,7 @@
 # 開発者向け情報
 
 ### **Project Teser**
-* [概要](https://github.com/Kvr0/Teser/wiki/OVERVIEW)
+* [ゲームの概要](https://github.com/Kvr0/Teser/wiki/OVERVIEW)
 
 ***
 
