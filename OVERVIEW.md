@@ -1,4 +1,4 @@
 # Project TeseRとは
 
-Project TeseRは、並木舞倉鯖メンバーが協力し作る、本格的minecraftRPGデータパック計画のことです。
+Project TeseRは、並木舞倉鯖面子による"本格的minecraftRPGデータパック作成プロジェクト"です。
 
