@@ -10,10 +10,11 @@ MINV
 * DataStorage
 ***
 ### Propaties
+* MINV:Loadflag
 ***
 ### Methods
 ***
-### Callback
+### Callbacks
 ***
 ### EntityTags
 ***
