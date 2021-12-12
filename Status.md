@@ -7,6 +7,7 @@ STATUS
 ***
 ### Requirements
 * CalculationHelp
+* DataStorage
 ***
 ### 要素
 * STATUS.LoadFlag (CHELP.LoadFlag)
