@@ -24,14 +24,20 @@ STATUS
   * AGI
   * LUK
 * Calced Values
+<br>**HP**
   * HP
   * MaxHP
+<br>**MP**
   * MP
   * MaxMP
+  * MPRecoverySpeed
+<br>**Attack**
   * AttackDamage
   * AttackKnockback
+<br>**Deffence**
   * Armor
   * ArmorThoughness
   * KnockbackRegistance
+<br>**Speed**
   * AttackSpeed
   * MovementSpeed
