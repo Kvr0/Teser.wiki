@@ -6,8 +6,8 @@
 #### Requirement
 ***
 #### 要素
+- [CalculationHelp](https://github.com/Kvr0/Teser/wiki/CalculationHelp)
 - [GlobalClock](https://github.com/Kvr0/Teser/wiki/GlobalClock)
-- 計算補助
 - アイテムステータス
 - エンティティステータス
 - 経験値システム
