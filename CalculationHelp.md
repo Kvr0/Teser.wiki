@@ -2,12 +2,12 @@
 ### 概要
 計算補助
 ***
-### 識別子
+### ID
 CHELP
 ***
 ### Requirements
 ***
-### 要素
+### Propaties
 * CHELP.LoadFlag
 * CHELP.Buffer
 * CHELP.Number
