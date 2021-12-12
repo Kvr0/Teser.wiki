@@ -10,5 +10,5 @@ STATUS
 * DataStorage
 ***
 ### 要素
-* STATUS.LoadFlag (CHELP.LoadFlag)
+* STATUS:LoadFlag
 
