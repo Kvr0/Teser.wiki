@@ -6,5 +6,5 @@ GCLOCK
 ### 要素
 - GCLOCK.Clock
 - GCLOCK.Global
-- GCLOCK.LoadFlag
+- GCLOCK.LoadFlag(CHELP.LoadFlag)
 
