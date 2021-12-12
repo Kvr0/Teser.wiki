@@ -9,5 +9,4 @@ DSTORAGE
 * CalculationHelp
 ***
 ### 要素
-* DSTORAGE.LoadFlag (CHELP.LoadFlag)
-
+* DSTORAGE:LoadFlag
