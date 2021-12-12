@@ -6,6 +6,7 @@
 #### 要素
 - [CalculationHelp](https://github.com/Kvr0/Teser/wiki/CalculationHelp)
 - [GlobalClock](https://github.com/Kvr0/Teser/wiki/GlobalClock)
+- [DataStorage](https://github.com/Kvr0/Teser/wiki/DataStorage)
 - [Status](https://github.com/Kvr0/Teser/wiki/Status)
 - アイテムステータス
 - 経験値システム
