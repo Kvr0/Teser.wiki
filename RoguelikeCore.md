@@ -9,7 +9,7 @@
 - [GlobalClock](https://github.com/Kvr0/Teser/wiki/GlobalClock)
 - [DataStorage](https://github.com/Kvr0/Teser/wiki/DataStorage)
 - [ExpSystem](https://github.com/Kvr0/Teser/wiki/ExpSystem)
+- [ItemAction](https://github.com/Kvr0/Teser/wiki/ItemAction)
 - [ItemStatus](https://github.com/Kvr0/Teser/wiki/ItemStatus)
 - [Status](https://github.com/Kvr0/Teser/wiki/Status)
-- アイテムアクション
-- MoreInventory
+- [MoreInventory](https://github.com/Kvr0/Teser/wiki/MoreInventory)
