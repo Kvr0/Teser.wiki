@@ -2,13 +2,13 @@
 ### 概要
 経験値システム
 ***
-### 識別子
+### ID
 EXPSYS
 ***
 ### Requirements
 * CalculationHelp
 ***
-### 要素
+### Propaties
 * EXPSYS:LoadFlag
 ***
 ### EntityTags
