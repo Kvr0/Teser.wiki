@@ -15,10 +15,23 @@ STATUS
 ### EntityTags
 ***
 ### Status Values
-* STR
-* VIT
-* INT
-* RES
-* DEX
-* AGI
-* LUK
+* Base Values
+  * STR
+  * VIT
+  * INT
+  * RES
+  * DEX
+  * AGI
+  * LUK
+* Calced Values
+  * HP
+  * MaxHP
+  * MP
+  * MaxMP
+  * AttackDamage
+  * AttackKnockback
+  * Armor
+  * ArmorThoughness
+  * KnockbackRegistance
+  * AttackSpeed
+  * MovementSpeed
