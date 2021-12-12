@@ -9,11 +9,17 @@ EXPSYS
 * CalculationHelp
 ***
 ### Propaties
+* EXPSYS.NextEXP
+* EXPSYS.EXP
+* EXPSYS.Lv
 * EXPSYS:LoadFlag
 ***
 ### Methods
 * Next Exp Calculation
 * Level Calculation
+***
+### Callback
+* LevelUp
 ***
 ### EntityTags
 ***
