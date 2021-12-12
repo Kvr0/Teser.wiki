@@ -2,7 +2,7 @@
 ### 概要
 エンティティのステータスを制御
 ***
-### 識別子
+### ID
 STATUS
 ***
 ### Requirements
@@ -11,7 +11,7 @@ STATUS
 * ExpSystem
 * ItemStatus
 ***
-### 要素
+### Propaties
 * STATUS:LoadFlag
 ***
 ### EntityTags
