@@ -11,10 +11,16 @@ MINV
 ***
 ### Propaties
 * MINV:Loadflag
+* MINV.Page.Number
+* MINV.Page.Max
 ***
 ### Methods
 ***
 ### Callbacks
 ***
 ### EntityTags
+***
+### Pages
+Page.0 : Menu<br>
+Page.1 - Page.n : Inventoryies
 ***
