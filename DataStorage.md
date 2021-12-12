@@ -7,6 +7,7 @@ DSTORAGE
 ***
 ### Requirements
 * CalculationHelp
+* TransparentBarrierTexture (Resourcepack)
 ***
 ### 要素
 * DSTORAGE/entity
