@@ -14,3 +14,6 @@ ISTATUS
 ***
 ### EntityTags
 ***
+### Status Values
+* ATK
+* DEF
