@@ -12,6 +12,7 @@ DSTORAGE
 * DSTORAGE/player
   * DSTORAGE.PlayerID
   * DSTORAGE.PlayerID.Global
+  * DSTORAGE.PlayerID.Selected
   * dstorage:playerdata
 * DSTORAGE:LoadFlag
 * dstorage:selected
