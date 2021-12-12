@@ -11,4 +11,5 @@ STATUS
 ***
 ### 要素
 * STATUS:LoadFlag
-
+***
+### EntityTags
