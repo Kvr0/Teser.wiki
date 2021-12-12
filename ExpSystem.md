@@ -24,3 +24,6 @@ EXPSYS
 ### EntityTags
 * EXPSYS.NeedCheck
 ***
+### EXP Item
+{isEXP:1b,EXP:10}
+***
