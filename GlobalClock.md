@@ -2,13 +2,13 @@
 ### 概要
 利用可能な時計を追加
 ***
-### 識別子
+### ID
 GCLOCK
 ***
 ### Requirements
 * CalculationHelp
 ***
-### 要素
+### Propaties
 * GCLOCK.Clock
 * GCLOCK.Global
 * GCLOCK:LoadFlag
