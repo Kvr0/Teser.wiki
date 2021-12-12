@@ -11,5 +11,5 @@ GCLOCK
 ### 要素
 * GCLOCK.Clock
 * GCLOCK.Global
-* GCLOCK.LoadFlag (CHELP.LoadFlag)
+* GCLOCK:LoadFlag
 
