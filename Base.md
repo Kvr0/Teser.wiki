@@ -2,12 +2,12 @@
 ### 概要
 基底制御
 ***
-### 識別子
+### ID
 BASE
 ***
 ### Requirements
 ***
-### 要素
+### Propaties
 * BASE.Loaded
 ***
 ### EntityTags
