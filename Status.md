@@ -15,3 +15,10 @@ STATUS
 ### EntityTags
 ***
 ### Status Values
+* STR
+* VIT
+* INT
+* RES
+* DEX
+* AGI
+* LUK
