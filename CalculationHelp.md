@@ -12,3 +12,4 @@ CHELP
 * CHELP.Buffer
 * CHELP.Number
 * CHELP.NBTBuffer
+* CHELP:LoadFlag
