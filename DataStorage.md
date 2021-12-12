@@ -9,6 +9,7 @@ DSTORAGE
 * CalculationHelp
 ***
 ### 要素
+* DSTORAGE/entity
 * DSTORAGE/player
   * DSTORAGE.PlayerID
   * DSTORAGE.PlayerID.Global
