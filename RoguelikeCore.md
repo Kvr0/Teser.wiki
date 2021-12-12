@@ -7,7 +7,6 @@
 ***
 #### 要素
 - [GlobalClock](https://github.com/Kvr0/Teser/wiki/GlobalClock)
-- Global Clock (GCLOCK)
 - 計算補助
 - アイテムステータス
 - エンティティステータス
