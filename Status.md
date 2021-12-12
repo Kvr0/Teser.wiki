@@ -13,3 +13,5 @@ STATUS
 * STATUS:LoadFlag
 ***
 ### EntityTags
+***
+### Status Values
