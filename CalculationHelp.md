@@ -7,4 +7,4 @@ CHELP
 - CHELP.LoadFlag
 - CHELP.Buffer
 - CHELP.Number
-
+- CHELP.NBTBuffer
