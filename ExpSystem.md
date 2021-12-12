@@ -12,6 +12,7 @@ EXPSYS
 * EXPSYS:LoadFlag
 ***
 ### Methods
+* Next Exp Calculation
 * Level Calculation
 ***
 ### EntityTags
