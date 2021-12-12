@@ -19,4 +19,5 @@ DSTORAGE
 * dstorage:selected
 ***
 ### EntityTags
+* DSTORAGE.Entity.Init
 * DSTORAGE.PlayerID.Have
