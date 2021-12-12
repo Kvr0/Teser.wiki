@@ -9,4 +9,6 @@ DSTORAGE
 * CalculationHelp
 ***
 ### 要素
+* DSTORAGE/player
+  * DSTORAGE.PlayerID
 * DSTORAGE:LoadFlag
