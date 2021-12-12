@@ -8,7 +8,7 @@ CHELP
 ### Requirements
 ***
 ### 要素
-- CHELP.LoadFlag
-- CHELP.Buffer
-- CHELP.Number
-- CHELP.NBTBuffer
+* CHELP.LoadFlag
+* CHELP.Buffer
+* CHELP.Number
+* CHELP.NBTBuffer
