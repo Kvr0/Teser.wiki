@@ -11,4 +11,5 @@ DSTORAGE
 ### 要素
 * DSTORAGE/player
   * DSTORAGE.PlayerID
+  * DSTORAGE.PlayerID.Global
 * DSTORAGE:LoadFlag
