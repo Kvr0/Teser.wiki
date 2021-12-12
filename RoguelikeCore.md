@@ -8,8 +8,8 @@
 - [CalculationHelp](https://github.com/Kvr0/Teser/wiki/CalculationHelp)
 - [GlobalClock](https://github.com/Kvr0/Teser/wiki/GlobalClock)
 - [DataStorage](https://github.com/Kvr0/Teser/wiki/DataStorage)
+- [ItemStatus](https://github.com/Kvr0/Teser/wiki/ItemStatus)
 - [Status](https://github.com/Kvr0/Teser/wiki/Status)
-- アイテムステータス
 - 経験値システム
 - アイテムアクション
 - MoreInventory
