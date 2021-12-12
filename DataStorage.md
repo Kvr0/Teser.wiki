@@ -2,14 +2,14 @@
 ### 概要
 エンティティのデータを制御
 ***
-### 識別子
+### ID
 DSTORAGE
 ***
 ### Requirements
 * CalculationHelp
 * TransparentBarrierTexture (Resourcepack)
 ***
-### 要素
+### Propaties
 * DSTORAGE/entity
 * DSTORAGE/player
   * DSTORAGE.PlayerID
