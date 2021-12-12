@@ -5,5 +5,5 @@
 
 ***
 
-### **Teser**
+### **TeseR**
 * [ゲームの概要](https://github.com/Kvr0/Teser/wiki/OVERVIEW)
