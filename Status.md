@@ -8,6 +8,8 @@ STATUS
 ### Requirements
 * CalculationHelp
 * DataStorage
+* ExpSystem
+* ItemStatus
 ***
 ### 要素
 * STATUS:LoadFlag
