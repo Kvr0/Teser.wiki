@@ -23,6 +23,8 @@ STATUS
   * DEX
   * AGI
   * LUK
+  * Lv
+  * Exp
 #### Calced Values
 * **HP**
   * HP
