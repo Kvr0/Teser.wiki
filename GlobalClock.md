@@ -12,4 +12,5 @@ GCLOCK
 * GCLOCK.Clock
 * GCLOCK.Global
 * GCLOCK:LoadFlag
-
+***
+### EntityTags
