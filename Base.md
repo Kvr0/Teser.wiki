@@ -9,3 +9,5 @@ BASE
 ***
 ### 要素
 * BASE.Loaded
+***
+### EntityTags
