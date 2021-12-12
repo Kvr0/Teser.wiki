@@ -11,5 +11,8 @@ EXPSYS
 ### Propaties
 * EXPSYS:LoadFlag
 ***
+### Methods
+* Level Calculation
+***
 ### EntityTags
 ***
