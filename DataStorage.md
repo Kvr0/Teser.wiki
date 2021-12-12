@@ -13,6 +13,7 @@ DSTORAGE
   * DSTORAGE.PlayerID
   * DSTORAGE.PlayerID.Global
 * DSTORAGE:LoadFlag
+* dstorage:selected
 ***
 ### EntityTags
 * DSTORAGE.PlayerID.Have
