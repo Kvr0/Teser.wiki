@@ -1,1 +1,0 @@
-# GlobalClock(GCLOCK)
