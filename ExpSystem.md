@@ -25,5 +25,5 @@ EXPSYS
 * EXPSYS.NeedCheck
 ***
 ### EXP Item
-{isEXP:1b,EXP:10}
+`{isEXP:1b,EXP:10}`
 ***
