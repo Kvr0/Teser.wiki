@@ -22,6 +22,7 @@ MINV
 ***
 ### EntityTags
 * MINV.Installed
+* MINV.InvCheck.TypeChanged
 ***
 ### Pages
 Page.0 : Menu<br>
