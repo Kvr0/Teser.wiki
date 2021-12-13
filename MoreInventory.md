@@ -11,6 +11,8 @@ MINV
 ***
 ### Propaties
 * MINV:Loadflag
+* MINV.Type
+* MINV.Menu.Number
 * MINV.Page.Number
 * MINV.Page.Max
 ***
@@ -19,8 +21,9 @@ MINV
 ### Callbacks
 ***
 ### EntityTags
+* MINV.Installed
 ***
 ### Pages
 Page.0 : Menu<br>
-Page.1 - Page.n : Inventoryies
+Page.1 - Page.100 : Inventoryies
 ***
