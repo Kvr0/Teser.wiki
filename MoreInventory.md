@@ -11,6 +11,9 @@ MINV
 ***
 ### Propaties
 * MINV:Loadflag
+* MINV.MenuType
+* MINV.Counter.0
+* MINV.Counter.1
 ***
 ### Methods
 ***
@@ -19,6 +22,5 @@ MINV
 ### EntityTags
 ***
 ### Pages
-Page.0 : Menu<br>
-Page.1 - Page.100 : Inventoryies
+0 root<br>
 ***
