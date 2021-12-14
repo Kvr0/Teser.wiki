@@ -11,18 +11,12 @@ MINV
 ***
 ### Propaties
 * MINV:Loadflag
-* MINV.Type
-* MINV.Menu.Number
-* MINV.Page.Number
-* MINV.Page.Max
 ***
 ### Methods
 ***
 ### Callbacks
 ***
 ### EntityTags
-* MINV.Installed
-* MINV.InvCheck.TypeChanged
 ***
 ### Pages
 Page.0 : Menu<br>
