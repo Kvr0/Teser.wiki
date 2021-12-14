@@ -13,5 +13,6 @@ CHELP
 * CHELP.Number
 * CHELP.NBTBuffer
 * CHELP:LoadFlag
+* Tag:all_item
 ***
 ### EntityTags
