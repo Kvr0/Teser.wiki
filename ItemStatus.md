@@ -15,5 +15,26 @@ ISTATUS
 ### EntityTags
 ***
 ### Status Values
-* ATK
-* DEF
+* STR
+* VIT
+* INT
+* RES
+* DEX
+* AGI
+* LUK
+* HP
+* MaxHP
+* MP
+* MP
+* MaxMP
+* MPRecoverySpeed
+* Attack
+* AttackDamage
+* AttackKnockback
+* Deffence
+* Armor
+* ArmorThoughness
+* KnockbackRegistance
+* Speed
+* AttackSpeed
+* MovementSpeed
