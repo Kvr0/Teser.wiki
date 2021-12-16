@@ -22,3 +22,5 @@
 <br> アイテムステータス制御
 - [Status](https://github.com/Kvr0/Teser/wiki/Status)
 <br> ステータス制御
+- [JobSystem](https://github.com/Kvr0/Teser/wiki/JobSystem)
+<br> 職業
