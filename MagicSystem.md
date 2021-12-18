@@ -18,3 +18,9 @@ MS
 ***
 ### EntityTags
 ***
+### Magic Propaties
+* Delay Time
+* Velocity
+ * Direction
+ * Speed
+***
