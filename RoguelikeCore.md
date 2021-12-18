@@ -16,6 +16,8 @@
 <br> 経験値/レベル制御
 - [MoreInventory](https://github.com/Kvr0/Teser/wiki/MoreInventory)
 <br> 追加インベントリー
+- [Magic](https://github.com/Kvr0/Teser/wiki/Magic)
+<br> 魔法制御
 - [ItemAction](https://github.com/Kvr0/Teser/wiki/ItemAction)
 <br> 特殊アイテム制御
 - [ItemStatus](https://github.com/Kvr0/Teser/wiki/ItemStatus)
