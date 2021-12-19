@@ -1,29 +1,37 @@
 # ExpSystem
-### 概要
-経験値システム
+## Description
 ***
-### ID
-EXPSYS
+> 経験値制御
+## ID
 ***
-### Requirements
-* CalculationHelp
+> ESYS
+## Relations
 ***
-### Propaties
-* EXPSYS.NextEXP
-* EXPSYS.EXP
-* EXPSYS.Lv
-* EXPSYS:LoadFlag
+>* CalculationHelp
+## Buffers
 ***
-### Methods
-* Next Exp Calculation
-* Level Calculation
+>* S:EXPSYS.NextEXP
+>* S:EXPSYS.EXP
+>* S:EXPSYS.Lv
+## Propaties
 ***
-### Callback
-* LevelUp
+>* S:ESYS (CHELP.Loadflag)
+## Methods
 ***
-### EntityTags
-* EXPSYS.NeedCheck
+>* Check Level Up
+>* Reset
+## Callbacks
 ***
-### EXP Item
-`{isEXP:1b,EXP:10}`
+>* levelup
+## Tags
+***
+>* ### Entity
+>>* EXPSYS.NeedCheck
+>>* EXPSYS.NeedCheck.1
+>* ### Blocks
+>* ### Items
+>* ### EntityTypes
+>* ### Functions
+>>* levelup
+## SubClass
 ***
