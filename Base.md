@@ -1,13 +1,34 @@
 # Base
-### 概要
-基底制御
+## Description
 ***
-### ID
-BASE
+> 基底制御
+## ID
 ***
-### Requirements
+> BASE
+## Relations
 ***
-### Propaties
-* BASE.Loaded
+## Buffers
 ***
-### EntityTags
+>* S:BASE.Loaded
+## Propaties
+***
+>* S:Global (BASE.Loaded)
+## Methods
+***
+## Callbacks
+***
+>* load
+>* unload
+>* tick
+## Tags
+***
+>* ### Entity
+>* ### Blocks
+>* ### Items
+>* ### EntityTypes
+>* ### Functions
+>>* load
+>>* unload
+>>* tick
+## SubClass
+***
