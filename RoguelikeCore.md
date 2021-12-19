@@ -12,6 +12,8 @@
 <br> 共通時計
 - [DataStorage](https://github.com/Kvr0/Teser/wiki/DataStorage)
 <br> データ管理
+- [PartySystem](https://github.com/Kvr0/Teser/wiki/PartySystem)
+<br> パーティーシステム
 - [ExpSystem](https://github.com/Kvr0/Teser/wiki/ExpSystem)
 <br> 経験値/レベル制御
 - [MoreInventory](https://github.com/Kvr0/Teser/wiki/MoreInventory)
