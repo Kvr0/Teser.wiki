@@ -1,26 +1,79 @@
 # MoreInventory
-### 概要
-追加インベントリーの制御
+## Description
 ***
-### ID
-MINV
+> 追加のインベントリーの制御
+## ID
 ***
-### Requirements
-* CalculationHelp
-* DataStorage
+> MINV
+## Relations
 ***
-### Propaties
-* MINV:Loadflag
-* MINV.MenuType
-* MINV.Counter.0
-* MINV.Counter.1
+>* CalculationHelp
+>* DataStorage
+## Buffers
 ***
-### Methods
+>* S:MINV.MenuType
+>* S:MINV.Counter.0
+>* S:MINV.Counter.1
+## Propaties
 ***
-### Callbacks
+>* S:MINV (CHELP.Loadflag)
+## Methods
 ***
-### EntityTags
+>* Install
+>* Uninstall
+>* Restore Menu Item
+>* Load Menu Data
+>* Run Menu Function
+## Callbacks
 ***
-### Pages
-0 root<br>
+## Tags
 ***
+>* ### Entity
+>>* MINV.Installed
+>* ### Blocks
+>* ### Items
+>* ### EntityTypes
+>* ### Functions
+## Menus
+> 0. Root
+> 1. Main
+***
+## SubClass
+***
+># Lib
+>## Description
+>***
+>## ID
+>***
+> MINV
+>## Relations
+>***
+>* MoreInventory
+>## Buffers
+>***
+>## Propaties
+>***
+>## Methods
+>***
+>* Copy Inventory
+>* Get Inventory
+>* Get Inventory Without Parts
+>* Set Inventory
+>* Restore All Parts
+>* Change Menu
+>* Clear All Parts
+>* Clear Inventory
+>* Clear Parts
+>* Eject Items
+>* Go to Root
+>## Callbacks
+>***
+>## Tags
+>***
+>>* ### Entity
+>>* ### Blocks
+>>* ### Items
+>>* ### EntityTypes
+>>* ### Functions
+>## SubClass
+>***
