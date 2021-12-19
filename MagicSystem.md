@@ -1,26 +1,68 @@
 # MagicSystem
-### 概要
-魔法制御
+## Description
 ***
-### ID
-MS
+## ID
 ***
-### Requirements
-* CalculationHelp
-* DataStorage
+> MS
+## Relations
 ***
-### Propaties
-* MS:Loadflag
+>* CalculationHelp
+## Buffers
 ***
-### Methods
+## Propaties
 ***
-### Callbacks
+>* S:MS (CHELP.Loadflag)
+## Methods
 ***
-### EntityTags
+## Callbacks
 ***
-### Magic Propaties
-* Delay Time
-* Velocity
- * Direction
- * Speed
+## Tags
 ***
+>* ### Entity
+>* ### Blocks
+>* ### Items
+>* ### EntityTypes
+>* ### Functions
+## SubClass
+***
+># Motion
+>## Description
+>***
+>## ID
+>***
+>> MS.Motion
+>## Relations
+>***
+>>* MagicSystem
+>## Buffers
+>***
+>>* S:MS.Motion.Dir.X
+>>* S:MS.Motion.Dir.Y
+>>* S:MS.Motion.Dir.Z
+>>* S:MS.Motion.Speed
+>## Propaties
+>***
+>>* S:#MS.Motion.Motion.X (CHELP.Buffer)
+>>* S:#MS.Motion.Motion.Y (CHELP.Buffer)
+>>* S:#MS.Motion.Motion.Z (CHELP.Buffer)
+>## Methods
+>***
+>>* Get Direction
+>>* Copy Direction
+>>* Calc Motion
+>>* Apply Motion
+>>* Apply and Calc Motion
+>## Callbacks
+>***
+>## Tags
+>***
+>>* ### Entity
+>>>* MS.Motion.Once
+>>>* MS.Motion.Always
+>>>* MS.Motion.CopyTarget
+>>* ### Blocks
+>>* ### Items
+>>* ### EntityTypes
+>>* ### Functions
+>## SubClass
+>***
